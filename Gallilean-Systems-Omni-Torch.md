@@ -6,4 +6,4 @@ The First prototype of the the Omni-Torch was created by a bored engineer at Gal
 
 The omni-torch was designed with making life in space easier in mind, with multiple canister technologies, to bind, separate, heat, oxidize and repair almost anything on a modern space station.
 
-Use with caution, overheating the nano-technology inside the cans can cause explosive reactions or nothing at all. 
+Use with caution, overheating the nano-technology inside the cans can cause explosive reactions, paradoxes involving your own grandmother, or simply nothing at all, which is the most suspicious. 
