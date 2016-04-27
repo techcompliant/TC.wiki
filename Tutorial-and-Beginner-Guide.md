@@ -1,7 +1,9 @@
 Controls(Default)
 
   E - Interact
+
   F - Toggle Mouse Lock
+
 Tab - Open PDA
 
 Just Starting Out/How To Play
