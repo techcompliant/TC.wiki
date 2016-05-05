@@ -1,9 +1,17 @@
 ##Controls(Default)
 
  *  E - Interact
- *  F - Toggle Mouse Lock
- * Tab - Open PDA (Must be in Inventory)
- * I - Open Inventory
- * O - Open Options
+ *  Right Mouse Button - Toggle Mouse Interact
+ *  Tab - Open PDA (Must be in Inventory)
+ *  I - Open Inventory
+ *  O/Esc - Open Options
 
-**GOOD LUCK**
+##Items 
+
+###PDA
+
+
+###Multimeter
+
+
+###Omni-Torch
