@@ -8,7 +8,7 @@
  *  L - Flash Light toggle
  *  C - Switch Camera
  *  Z - Prone (Hold)
-  * Ctrl - Crouch  (Hold)
+ * Ctrl - Crouch  (Hold)
 
 ##Items 
 
