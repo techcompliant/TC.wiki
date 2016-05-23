@@ -6,6 +6,9 @@
  *  I - Open Inventory
  *  O/Esc - Open Options
  *  L - Flash Light toggle
+ *  C - Switch Camera
+ *  Z - Prone (Hold)
+  * Ctrl - Crouch  (Hold)
 
 ##Items 
 
