@@ -1,18 +1,18 @@
 ## Air Composition
 
-The air in a station or a ship needs to be carefully regulated to maintain a healthy balance of gasses and temperatures.  Humans work best at (X units) of oxygen, and usually you'll want a diluent, like nitrogen, to reduce risk of fires.  Waste products, like carbon dioxide, will need to be removed, and either reprocessed or disposed of.
+The air in a station or a ship needs to be carefully regulated to maintain a healthy balance of gasses and temperatures.  Humans work best at 20% of oxygen, and usually you'll want a diluent, like nitrogen, to reduce risk of fires.  Waste products, like carbon dioxide, will need to be removed, and either reprocessed or vented.
 
 ### Oxygen
 
-Oxygen needs to be kept within a safe range.  Too much and you will suffer from oxygen toxicity, too little, hypoxia.  Oxygen can be made via hydrolysis of water, or via the Bosch reaction from CO2.
+Oxygen needs to be kept within a safe range.  Too much and you will suffer from oxygen toxicity and burst into flame while giggling yourself to a crisp, too little, hypoxia and an excellent smurf impression.  Oxygen can be made via hydrolysis of water, or via the Bosch reaction from CO2.
 
 ### Carbon Dioxide
 
-Carbon dioxide is the primary waste gas of humans.  Too much will case carbon dioxide poisoning.  Carbon dioxide can be removed via high pressure liquefaction, or via pressure swing adsorption.  It can be converted into elemental carbon and oxygen via the Bosch process.
+Carbon dioxide is the primary waste gas of humans.  Too much will cause carbon dioxide poisoning.  Carbon dioxide can be removed via high pressure liquefaction, or via pressure swing adsorption.  It can be converted into elemental carbon and oxygen via the Bosch process.  CO2 scrubbers are a short-term solution also.
 
 ### Nitrogen
 
-Nitrogen is the primary diluent of choice, and used to reduce the risk of fire.  Nitrogen is not normally consumed or produced, but may need occasional replenishment due to leaks and ruptures of the hull.
+Nitrogen is the primary diluent of choice, and used to reduce the risk of fire.  Nitrogen is not normally consumed or produced, but may need occasional replenishment due to leaks, displacement by other gases and ruptures of the hull.
 
 ## Air Monitoring
 ### Pressure
@@ -30,7 +30,7 @@ Gasses can be pulled from or pushed to the interior of a vessel via air vents.  
 
 ### Separation
 
-Gasses can be combined relatively simply, but the separation is much more complicated.  The standard system involves the liquefaction of the desired gas, and then separation of the liquid.  The conditions of liquefying vary for each gas.
+Gasses can be combined relatively simply, but the separation is much more complicated.  The standard system involves the liquefaction of the desired gas, and then separation of the liquid.  The conditions of liquefying vary for each gas.  
 
 #### CO2
 
