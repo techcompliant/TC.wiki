@@ -1,6 +1,6 @@
 ## Air Composition
 
-The air in a station or a ship needs to be carefully regulated to maintain a healthy balance of gasses and temperatures.  Humans work best at 20% of oxygen, and an inert diluent is needed, like nitrogen, to reduce risk of fires.  Waste products, like carbon dioxide, will need to be removed, and either reprocessed or vented.
+The air in a station or a ship needs to be carefully regulated to maintain a healthy balance of gasses and temperatures.  Humans work best at between 19758 and 23811 pascals of oxygen, and an inert diluent, like nitrogen, is recommended to reduce risk of fires.  Waste products, like carbon dioxide, will need to be removed, and either reprocessed or vented.
 
 ### Oxygen
 
