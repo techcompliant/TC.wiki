@@ -147,6 +147,26 @@ No packet body
 Error uint32
 ```
 
+#### List DT
+The client sends a request to list a device tree.  This returns all the devices in the tree.
+
+| Request | Response |
+|---------|----------|
+| 0x0108  | 0x8108   |
+
+##### Request
+No packet body
+
+##### Response
+```
+struct Device {
+    ID uint16
+    Class uint32
+    ChildCount uint16
+    Children [uint16]Device
+}
+```
+
 #### Send Device Message
 This packet sends a message to a specific device.  It can be sent in either direction, to allow events to pass to or from the emulated device.  The exact details of this message depend on the device the message is sent to.  Examples include key presses for a keyboard and similar.  This packet does not follow a "request/response" pattern.
 
