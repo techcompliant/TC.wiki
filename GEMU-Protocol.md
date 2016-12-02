@@ -83,6 +83,7 @@ Parameters
 ```
 ##### Response
 ```
+ClassID		uint32
 DeviceID 	uint16
 Error 		uint32
 ```
